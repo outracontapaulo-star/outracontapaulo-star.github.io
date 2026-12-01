@@ -1,0 +1,20 @@
+STUDIO OS — VERSÃO INSTALÁVEL (PWA)
+
+Arquivos:
+- index.html: painel Studio OS
+- manifest.webmanifest: configuração de instalação
+- sw.js: cache do aplicativo para reabertura offline
+- icon-192.png e icon-512.png: ícones do aplicativo
+
+COMO PUBLICAR
+1. Envie todos os arquivos desta pasta para um serviço de hospedagem estática com HTTPS.
+2. Abra o endereço publicado no Safari do iPhone.
+3. Toque em Compartilhar.
+4. Escolha "Adicionar à Tela de Início".
+5. Confirme em "Adicionar".
+
+IMPORTANTE
+- A instalação pelo Safari exige que o conteúdo esteja publicado em HTTPS; abrir o HTML diretamente pelo app Arquivos não ativa o modo PWA.
+- Os registros principais são guardados no armazenamento local do navegador/dispositivo. Evite limpar os dados do Safari.
+- A aprovação remota do cliente depende da integração `claude.use("db")` disponível no ambiente de origem. A instalação PWA, por si só, não cria essa integração nem sincroniza dados entre dispositivos.
+- Esta adaptação preserva o código e as funções existentes; não é uma auditoria ou correção integral da lógica do sistema.
